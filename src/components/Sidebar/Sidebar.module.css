@@ -1,0 +1,136 @@
+.sidebar {
+  width: 320px;
+  background: #ffffff;
+  padding: 40px 30px;
+  height: fit-content;
+  position: sticky;
+  top: 90px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin: 0;
+  color: #000000;
+}
+
+.closeButton {
+  display: none;
+}
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.navItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #999999;
+  text-decoration: none;
+  font-size: 16px;
+  transition: color 0.3s;
+  padding: 4px 0;
+}
+
+.navItem:hover {
+  color: #666666;
+}
+
+.navItem.active {
+  color: #000000;
+  font-weight: 500;
+}
+
+.bullet {
+  color: #4a3f35;
+  font-size: 12px;
+  width: 16px;
+  text-align: center;
+}
+
+.bulletEmpty {
+  color: #d0d0d0;
+  font-size: 12px;
+  width: 16px;
+  text-align: center;
+}
+
+.mobileToggle {
+  display: none;
+}
+
+.overlay {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .sidebar {
+    position: fixed;
+    top: 0;
+    left: -100%;
+    width: 320px;
+    height: 100vh;
+    z-index: 1000;
+    transition: left 0.3s;
+    border-radius: 0;
+  }
+
+  .sidebar.open {
+    left: 0;
+  }
+
+  .closeButton {
+    display: flex;
+    background: none;
+    border: none;
+    color: #666666;
+    cursor: pointer;
+    padding: 8px;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .closeButton:hover {
+    color: #000000;
+  }
+
+  .mobileToggle {
+    display: flex;
+    position: fixed;
+    left: 20px;
+    top: 20px;
+    z-index: 999;
+    background: white;
+    border: 1px solid #e5e5e5;
+    border-radius: 4px;
+    padding: 8px;
+    cursor: pointer;
+    color: #666666;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .overlay {
+    display: block;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 999;
+  }
+}
