@@ -16,17 +16,24 @@ export interface Product {
   specifications: {
     type: string;
     roasting: string;
-    processing: string;
-    grinding: string;
-    acidity: string;
-    bitterness: string;
-    country: string;
-    regionFlavor: string;
-    packaging: string;
+    form: string;
+    composition: string;
+    volume: string;
+    originCountry: string;
+    manufacturerCountry: string;
   };
+  inStock: boolean;
+  stock?: number;
 }
 
 export interface CartItem {
-  productId: string;
+  id: string;
+  title: string;
+  image: string;
+  price: number;
   quantity: number;
+  weight: string;
+  articleNumber: string;
+  inStock: boolean;
+  stock?: number;
 }

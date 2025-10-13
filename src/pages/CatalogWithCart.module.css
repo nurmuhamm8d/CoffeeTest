@@ -1,0 +1,20 @@
+.wrap {
+  width: 1440px;
+  margin: 0 auto;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 24px 1003px 11px 378px 24px;
+  align-items: start;
+}
+
+.gridWide {
+  display: grid;
+  grid-template-columns: 24px 1392px 24px;
+  align-items: start;
+}
+
+col {
+  display: block;
+}

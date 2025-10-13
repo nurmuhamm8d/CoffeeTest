@@ -1,260 +1,633 @@
 .footer {
-  background: #4a3f35;
-  color: #ffffff;
-  padding: 60px 0 0;
-  margin-top: 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 0px 0px 24px;
+  gap: 23px;
+  width: 1440px;
+  margin: 0 auto;
+  background: #FFFFFF;
+}
+
+.brownSection {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 32px 56px;
+  gap: 32px;
+  width: 1440px;
+  background: #4F3E32;
+  box-sizing: border-box;
 }
 
 .container {
-  max-width: 1400px;
-  margin: 0 auto;
-  padding: 0 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  width: 1328px;
 }
 
 .topSection {
-  display: grid;
-  grid-template-columns: 2fr 1.5fr 1.5fr;
-  gap: 60px;
-  margin-bottom: 50px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 0px;
+  gap: 224px;
+  width: 1328px;
+  height: 265px;
 }
 
 .leftColumn {
   display: flex;
   flex-direction: column;
-  gap: 20px;
-}
-
-.middleColumn {
-  display: flex;
-  flex-direction: column;
-  gap: 20px;
-}
-
-.rightColumn {
-  display: flex;
-  flex-direction: column;
-  gap: 20px;
+  align-items: flex-start;
+  padding: 0px;
+  gap: 25px;
+  width: 290px;
+  height: 265px;
 }
 
 .logo {
+  width: 132px;
+  height: 14px;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
   font-size: 24px;
-  font-weight: 700;
-  letter-spacing: 2px;
-  margin-bottom: 16px;
+  line-height: 14px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: #FFFFFF;
 }
 
-.infoBlock {
+.deliveryBlock {
   display: flex;
   flex-direction: column;
-  gap: 12px;
-}
-
-.infoTitle {
-  color: #ffffff;
-  font-size: 14px;
-  font-weight: 600;
-  margin-bottom: 8px;
-}
-
-.infoText {
-  color: #d4c4b0;
-  font-size: 13px;
-  line-height: 1.6;
-  display: flex;
   align-items: flex-start;
-  gap: 8px;
+  padding: 0px;
+  gap: 4px;
+  width: 290px;
+  height: 55px;
 }
 
-.icon {
-  width: 16px;
-  height: 16px;
-  flex-shrink: 0;
-  filter: brightness(0) invert(1);
-  opacity: 0.7;
+.deliveryLabel {
+  width: 69px;
+  height: 17px;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 300;
+  font-size: 14px;
+  line-height: 17px;
+  color: #FFFFFF;
 }
 
-.colorIcon {
-  width: 20px;
-  height: 20px;
-  flex-shrink: 0;
-}
-
-.contactLink {
-  color: #d4c4b0;
-  text-decoration: none;
-  font-size: 13px;
+.deliveryText {
   display: flex;
-  align-items: center;
+  flex-direction: row;
+  align-items: flex-start;
+  padding: 0px;
+  gap: 4px;
+  width: 290px;
+  height: 34px;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 17px;
+  letter-spacing: -0.02em;
+  color: #FFFFFF;
+}
+
+.navBlock {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  padding: 0px 7px;
   gap: 8px;
-  transition: color 0.3s;
+  width: 106px;
+  height: 146px;
 }
 
-.contactLink:hover {
-  color: #ffffff;
-}
-
-.socialButton {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  background: transparent;
-  border: 1px solid rgba(212, 196, 176, 0.4);
-  color: #d4c4b0;
-  padding: 12px 24px;
-  border-radius: 30px;
-  text-decoration: none;
-  font-size: 14px;
-  transition: all 0.3s;
-  width: fit-content;
-}
-
-.socialButton:hover {
-  border-color: #d4c4b0;
-  background: rgba(212, 196, 176, 0.1);
-}
-
-.whatsappButton {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  background: transparent;
-  border: 1px solid rgba(212, 196, 176, 0.4);
-  color: #d4c4b0;
-  padding: 12px 24px;
-  border-radius: 30px;
-  text-decoration: none;
-  font-size: 14px;
-  transition: all 0.3s;
-  width: fit-content;
-}
-
-.whatsappButton:hover {
-  border-color: #d4c4b0;
-  background: rgba(212, 196, 176, 0.1);
+.seedIcon {
+  width: 14px;
+  height: 14px;
 }
 
 .navList {
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  align-items: flex-start;
+  padding: 0px;
+  gap: 16px;
+  width: 70px;
+  height: 146px;
 }
 
 .navLink {
-  color: #d4c4b0;
-  text-decoration: none;
-  font-size: 13px;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 14px;
   display: flex;
   align-items: center;
-  gap: 8px;
-  transition: color 0.3s;
+  color: #FFFFFF;
+  text-decoration: none;
 }
 
-.navLink:hover {
-  color: #ffffff;
-}
-
-.bulletIcon {
-  width: 8px;
-  height: 8px;
-  opacity: 0.6;
-}
-
-.mapLinks {
+.middleColumn {
   display: flex;
-  gap: 20px;
+  flex-direction: column;
   align-items: flex-start;
+  padding: 0px;
+  gap: 24px;
+  width: 173px;
+  height: 222px;
+}
+
+.contactBlock {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-start;
+  padding: 0px;
+  gap: 12px;
+}
+
+.contactLabel {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 15px;
+  display: flex;
+  align-items: center;
+  color: #FFFFFF;
+}
+
+.contactLink {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 0px;
+  gap: 4px;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 17px;
+  display: flex;
+  align-items: center;
+  text-transform: uppercase;
+  color: #FFFFFF;
+  text-decoration: none;
+}
+
+.buttonBlock {
+  width: 132px;
+}
+
+.socialBtn {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  padding: 8px 16px;
+  gap: 8px;
+  width: 100%;
+  height: 33px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 11.786px;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 17px;
+  display: flex;
+  align-items: center;
+  color: #FFFFFF;
+  text-decoration: none;
+}
+
+.rightColumn {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 0px;
+  gap: 24px;
+  width: 327px;
+  height: 216px;
+}
+
+.scheduleBlock {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 0px;
+  gap: 4px;
+  width: 189px;
+  height: 36px;
+}
+
+.scheduleLabel {
+  width: 94px;
+  height: 15px;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 15px;
+  display: flex;
+  align-items: center;
+  color: #FFFFFF;
+}
+
+.scheduleText {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  padding: 0px;
+  gap: 4px;
+  width: 189px;
+  height: 17px;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 17px;
+  display: flex;
+  align-items: center;
+  color: #FFFFFF;
+}
+
+.addressBlock {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 0px;
+  gap: 4px;
+  width: 327px;
+  height: 41px;
+}
+
+.addressLabel {
+  width: 48px;
+  height: 17px;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 300;
+  font-size: 14px;
+  line-height: 17px;
+  color: #FFFFFF;
+}
+
+.addressText {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  padding: 0px;
+  gap: 4px;
+  width: 303px;
+  height: 20px;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 17px;
+  letter-spacing: -0.02em;
+  color: #FFFFFF;
+}
+
+.mapBlock {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 0px;
+  gap: 16px;
+  width: 233px;
+  height: 91px;
+}
+
+.mapTitle {
+  width: 233px;
+  height: 17px;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 300;
+  font-size: 14px;
+  line-height: 17px;
+  color: #FFFFFF;
+}
+
+.mapRow {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 0px 24px;
+  gap: 16px;
+  width: 233px;
+  height: 58px;
 }
 
 .mapItem {
   display: flex;
   flex-direction: column;
+  justify-content: center;
   align-items: center;
-  gap: 8px;
+  padding: 0px;
+  gap: 9px;
+  width: 51px;
+  height: 58px;
   text-decoration: none;
-  transition: opacity 0.3s;
-}
-
-.mapItem:hover {
-  opacity: 0.8;
 }
 
 .mapIcon {
-  width: 48px;
-  height: 48px;
+  width: 32px;
+  height: 32px;
 }
 
 .mapLabel {
-  color: #d4c4b0;
-  font-size: 12px;
-  text-align: center;
+  width: 51px;
+  height: 17px;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 300;
+  font-size: 14px;
+  line-height: 17px;
+  color: #FFFFFF;
 }
 
-.bottomSection {
-  padding: 24px 40px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 16px;
-  background: #ffffff;
-  margin: 0 calc(-50vw + 50%);
-  padding-left: calc(50vw - 50%);
-  padding-right: calc(50vw - 50%);
+.icon {
+  width: 20px;
+  height: 20px;
+  filter: brightness(0) invert(1);
 }
 
-.legalLinks {
-  display: flex;
-  justify-content: space-between;
-  width: 100%;
-  max-width: 1320px;
-}
-
-.legalLink {
-  color: #666666;
-  text-decoration: underline;
-  font-size: 13px;
-  transition: color 0.3s;
-}
-
-.legalLink:hover {
-  color: #333333;
-}
-
-.copyrightContainer {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0;
-  font-size: 13px;
-  color: #666666;
-  text-align: center;
+.colorIcon {
+  width: 16px;
+  height: 16px;
 }
 
 .divider {
-  display: none;
+  width: 1328px;
+  height: 0px;
+  border: 0.5px solid #B3B3B3;
 }
 
-.heartIcon {
-  display: inline-block;
+.legalRow {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0px;
+  gap: 16px;
+  width: 1328px;
+  height: 17px;
 }
 
-@media (max-width: 1200px) {
-  .topSection {
-    grid-template-columns: repeat(3, 1fr);
+.legalLink {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 17px;
+  text-align: center;
+  text-decoration-line: underline;
+  color: #FFFFFF;
+}
+
+.whiteSection {
+  width: 1440px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.copyrightBlock {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0px;
+  gap: 16px;
+  width: 179px;
+  height: 47.23px;
+}
+
+.copyright {
+  width: 179px;
+  height: 15px;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 15px;
+  text-align: center;
+  letter-spacing: -0.02em;
+  color: #000000;
+}
+
+.madeWith {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  padding: 0px;
+  gap: 5px;
+  width: 110px;
+  height: 16.23px;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 15px;
+  text-align: center;
+  letter-spacing: -0.02em;
+  color: #000000;
+}
+
+.heart {
+  width: 16px;
+  height: 16.23px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #C92525;
+}
+
+@media (max-width: 440px) {
+  .footer {
+    width: 441px;
+    height: 793.23px;
+    padding: 0px 0px 24px;
+    gap: 24px;
   }
-}
 
-@media (max-width: 768px) {
-  .topSection {
-    grid-template-columns: 1fr;
-    gap: 30px;
-  }
-
-  .bottomRow {
-    flex-direction: column;
-    gap: 12px;
+  .brownSection {
+    width: 441px;
+    height: 687px;
+    padding: 24px 20px;
+    gap: 32px;
   }
 
   .container {
-    padding: 0 20px;
+    width: 401px;
+    height: 592px;
+    gap: 32px;
+  }
+
+  .topSection {
+    flex-direction: column;
+    width: 401px;
+    height: auto;
+    gap: 32px;
+  }
+
+  .leftColumn {
+    width: 102px;
+    height: 146px;
+    gap: 16px;
+    align-items: flex-end;
+    padding: 0px 7px;
+    order: 0;
+  }
+
+  .navBlock {
+    width: 88px;
+    height: auto;
+    padding: 0;
+    flex-direction: row;
+    gap: 4px;
+  }
+
+  .seedIcon {
+    width: 12px;
+    height: 12px;
+    background: #FFFFFF;
+    border-radius: 50%;
+  }
+
+  .navList {
+    width: 72px;
+    height: auto;
+    gap: 16px;
+  }
+
+  .navLink {
+    width: 72px;
+    height: 17px;
+  }
+
+  .middleColumn {
+    width: 189px;
+    height: 299px;
+    order: 1;
+  }
+
+  .scheduleBlock {
+    width: 189px;
+    height: 53px;
+    order: 0;
+  }
+
+  .scheduleLabel {
+    width: 94px;
+    height: 15px;
+  }
+
+  .scheduleText {
+    width: 189px;
+    height: 34px;
+  }
+
+  .contactBlock {
+    width: 189px;
+  }
+
+  .contactLabel {
+    font-size: 12px;
+    line-height: 15px;
+  }
+
+  .contactLink {
+    width: 189px;
+    height: 20px;
+  }
+
+  .buttonBlock {
+    width: 132px;
+    height: 33px;
+  }
+
+  .socialBtn {
+    width: 132px;
+    height: 33px;
+  }
+
+  .rightColumn {
+    width: 401px;
+    height: 215px;
+    gap: 16px;
+    order: 2;
+  }
+
+  .deliveryBlock {
+    width: 401px;
+    height: 53px;
+    order: 0;
+  }
+
+  .deliveryLabel {
+    width: 60px;
+    height: 15px;
+  }
+
+  .deliveryText {
+    width: 401px;
+    height: 34px;
+  }
+
+  .addressBlock {
+    width: 401px;
+    height: 39px;
+    order: 1;
+  }
+
+  .addressLabel {
+    width: 42px;
+    height: 15px;
+  }
+
+  .addressText {
+    width: 401px;
+    height: 20px;
+  }
+
+  .mapBlock {
+    width: 233px;
+    height: 91px;
+    order: 2;
+  }
+
+  .divider {
+    width: 401px;
+  }
+
+  .legalRow {
+    width: 401px;
+    height: 15px;
+  }
+
+  .legalLink {
+    font-size: 12px;
+    line-height: 15px;
+  }
+
+  .whiteSection {
+    width: 441px;
+  }
+
+  .copyrightBlock {
+    width: 110px;
+    height: 58.23px;
+    gap: 12px;
+  }
+
+  .copyright {
+    width: 110px;
+    height: 30px;
+  }
+
+  .madeWith {
+    width: 110px;
+    height: 16.23px;
   }
 }

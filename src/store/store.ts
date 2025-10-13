@@ -1,15 +1,14 @@
-import { configureStore } from '@reduxjs/toolkit';
-import { productsApi } from './api/productsApi';
-import cartReducer from './slices/cartSlice';
+import { configureStore } from '@reduxjs/toolkit'
+import { cartReducer } from './slices/cartSlice'
+import { productsApi } from './api/productsApi'
 
 export const store = configureStore({
   reducer: {
-    [productsApi.reducerPath]: productsApi.reducer,
     cart: cartReducer,
+    [productsApi.reducerPath]: productsApi.reducer
   },
-  middleware: (getDefaultMiddleware) =>
-    getDefaultMiddleware().concat(productsApi.middleware),
-});
+  middleware: (gDM) => gDM().concat(productsApi.middleware)
+})
 
-export type RootState = ReturnType<typeof store.getState>;
-export type AppDispatch = typeof store.dispatch;
+export type RootState = ReturnType<typeof store.getState>
+export type AppDispatch = typeof store.dispatch

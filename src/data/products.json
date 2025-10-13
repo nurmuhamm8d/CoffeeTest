@@ -6,25 +6,25 @@
       "en": "Coffee 1"
     },
     "weight": "500g",
-    "price": 14000,
+    "price": 23600,
     "isNew": true,
     "image": "/coffee.png",
     "description": {
       "ru": "Кофейное дерево в разных регионах плодоносит в разные сезоны — обычно различают периоды основного урожая и малого урожая, которые незначительно отличаются размерами ягод и также незначительно — вкусовыми качествами плодов. Считается, что чем выше растет кофейное дерево, тем более ароматный напиток получается из его зерен.",
       "en": "Coffee trees bear fruit in different seasons in different regions - usually, main harvest and small harvest periods are distinguished, which differ slightly in berry size and taste qualities. It is believed that the higher the coffee tree grows, the more aromatic the beverage from its beans."
     },
-    "articleNumber": "456",
+    "articleNumber": "564-65А",
     "specifications": {
       "type": "Кофе",
       "roasting": "Средняя",
-      "processing": "Обработка",
-      "grinding": "Arabica 100%",
-      "acidity": "Кислотность",
-      "bitterness": "300g",
-      "country": "Страна производитель",
-      "regionFlavor": "Региональная принадлежность",
-      "packaging": "Мексика"
-    }
+      "form": "Зёрна",
+      "composition": "Арабика 100%",
+      "volume": "500g",
+      "originCountry": "Южная Америка",
+      "manufacturerCountry": "Мексика"
+    },
+    "inStock": true,
+    "stock": 25
   },
   {
     "id": "2",
@@ -33,25 +33,25 @@
       "en": "Coffee 1"
     },
     "weight": "500g",
-    "price": 17500,
-    "isNew": true,
+    "price": 23600,
+    "isNew": false,
     "image": "/coffee.png",
     "description": {
       "ru": "Кофейное дерево в разных регионах плодоносит в разные сезоны — обычно различают периоды основного урожая и малого урожая, которые незначительно отличаются размерами ягод и также незначительно — вкусовыми качествами плодов. Считается, что чем выше растет кофейное дерево, тем более ароматный напиток получается из его зерен.",
       "en": "Coffee trees bear fruit in different seasons in different regions - usually, main harvest and small harvest periods are distinguished, which differ slightly in berry size and taste qualities. It is believed that the higher the coffee tree grows, the more aromatic the beverage from its beans."
     },
-    "articleNumber": "456",
+    "articleNumber": "564-65А",
     "specifications": {
       "type": "Кофе",
       "roasting": "Средняя",
-      "processing": "Обработка",
-      "grinding": "Arabica 100%",
-      "acidity": "Кислотность",
-      "bitterness": "300g",
-      "country": "Страна производитель",
-      "regionFlavor": "Региональная принадлежность",
-      "packaging": "Мексика"
-    }
+      "form": "Зёрна",
+      "composition": "Арабика 100%",
+      "volume": "500g",
+      "originCountry": "Южная Америка",
+      "manufacturerCountry": "Мексика"
+    },
+    "inStock": false,
+    "stock": 0
   },
   {
     "id": "3",
@@ -60,25 +60,25 @@
       "en": "Coffee 1"
     },
     "weight": "500g",
-    "price": 19600,
-    "isNew": true,
+    "price": 23600,
+    "isNew": false,
     "image": "/coffee.png",
     "description": {
       "ru": "Кофейное дерево в разных регионах плодоносит в разные сезоны — обычно различают периоды основного урожая и малого урожая, которые незначительно отличаются размерами ягод и также незначительно — вкусовыми качествами плодов. Считается, что чем выше растет кофейное дерево, тем более ароматный напиток получается из его зерен.",
       "en": "Coffee trees bear fruit in different seasons in different regions - usually, main harvest and small harvest periods are distinguished, which differ slightly in berry size and taste qualities. It is believed that the higher the coffee tree grows, the more aromatic the beverage from its beans."
     },
-    "articleNumber": "456",
+    "articleNumber": "564-65А",
     "specifications": {
       "type": "Кофе",
       "roasting": "Средняя",
-      "processing": "Обработка",
-      "grinding": "Arabica 100%",
-      "acidity": "Кислотность",
-      "bitterness": "300g",
-      "country": "Страна производитель",
-      "regionFlavor": "Региональная принадлежность",
-      "packaging": "Мексика"
-    }
+      "form": "Зёрна",
+      "composition": "Арабика 100%",
+      "volume": "500g",
+      "originCountry": "Южная Америка",
+      "manufacturerCountry": "Мексика"
+    },
+    "inStock": true,
+    "stock": 25
   },
   {
     "id": "4",
@@ -94,18 +94,18 @@
       "ru": "Кофейное дерево в разных регионах плодоносит в разные сезоны — обычно различают периоды основного урожая и малого урожая, которые незначительно отличаются размерами ягод и также незначительно — вкусовыми качествами плодов. Считается, что чем выше растет кофейное дерево, тем более ароматный напиток получается из его зерен.",
       "en": "Coffee trees bear fruit in different seasons in different regions - usually, main harvest and small harvest periods are distinguished, which differ slightly in berry size and taste qualities. It is believed that the higher the coffee tree grows, the more aromatic the beverage from its beans."
     },
-    "articleNumber": "456",
+    "articleNumber": "564-65А",
     "specifications": {
       "type": "Кофе",
       "roasting": "Средняя",
-      "processing": "Обработка",
-      "grinding": "Arabica 100%",
-      "acidity": "Кислотность",
-      "bitterness": "300g",
-      "country": "Страна производитель",
-      "regionFlavor": "Региональная принадлежность",
-      "packaging": "Мексика"
-    }
+      "form": "Зёрна",
+      "composition": "Арабика 100%",
+      "volume": "500g",
+      "originCountry": "Южная Америка",
+      "manufacturerCountry": "Мексика"
+    },
+    "inStock": true,
+    "stock": 25
   },
   {
     "id": "5",
@@ -121,17 +121,17 @@
       "ru": "Кофейное дерево в разных регионах плодоносит в разные сезоны — обычно различают периоды основного урожая и малого урожая, которые незначительно отличаются размерами ягод и также незначительно — вкусовыми качествами плодов. Считается, что чем выше растет кофейное дерево, тем более ароматный напиток получается из его зерен.",
       "en": "Coffee trees bear fruit in different seasons in different regions - usually, main harvest and small harvest periods are distinguished, which differ slightly in berry size and taste qualities. It is believed that the higher the coffee tree grows, the more aromatic the beverage from its beans."
     },
-    "articleNumber": "456",
+    "articleNumber": "564-65А",
     "specifications": {
       "type": "Кофе",
       "roasting": "Средняя",
-      "processing": "Обработка",
-      "grinding": "Arabica 100%",
-      "acidity": "Кислотность",
-      "bitterness": "300g",
-      "country": "Страна производитель",
-      "regionFlavor": "Региональная принадлежность",
-      "packaging": "Мексика"
-    }
+      "form": "Зёрна",
+      "composition": "Арабика 100%",
+      "volume": "500g",
+      "originCountry": "Южная Америка",
+      "manufacturerCountry": "Мексика"
+    },
+    "inStock": true,
+    "stock": 25
   }
 ]
