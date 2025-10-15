@@ -1,6 +1,5 @@
-/* Страница каталога - по макету */
 .page {
-  background: #FFFFFF;
+  background: #FBFBFB;
   min-height: 100vh;
   padding-top: 60px;
   display: flex;
