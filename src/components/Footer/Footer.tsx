@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import s from './Footer.module.css'
 
+
 export const Footer = () => {
   const { t } = useTranslation()
 

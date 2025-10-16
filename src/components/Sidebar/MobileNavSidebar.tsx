@@ -9,7 +9,6 @@ type Props = {
 
 export const MobileNavSidebar = ({ isOpen, onClose }: Props) => {
   const { t } = useTranslation()
-
   if (!isOpen) return null
 
   return (
@@ -18,7 +17,7 @@ export const MobileNavSidebar = ({ isOpen, onClose }: Props) => {
       <div className={s.sidebar}>
         <div className={s.header}>
           <div className={s.logo}>COFFEINO</div>
-          <button className={s.closeBtn} onClick={onClose}>
+          <button className={s.closeBtn} onClick={onClose} aria-label="close">
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
               <path d="M18 6L6 18M6 6L18 18" stroke="#525252" strokeWidth="2" strokeLinecap="round"/>
             </svg>
@@ -32,16 +31,16 @@ export const MobileNavSidebar = ({ isOpen, onClose }: Props) => {
               {t('header.home')}
             </Link>
           </div>
-          <Link to="/catalog" className={s.navLink} onClick={onClose}>
-            {t('header.catalog')}
-          </Link>
-          <Link to="/order" className={s.navLink} onClick={onClose}>
-            {t('header.tracking')}
-          </Link>
-          <Link to="/about" className={s.navLink} onClick={onClose}>
+
+          <Link to="/about" className={`${s.navLink} ${s.navLinkPad}`} onClick={onClose}>
             {t('header.about')}
           </Link>
-          <Link to="/contacts" className={s.navLink} onClick={onClose}>
+
+          <Link to="/order" className={`${s.navLink} ${s.navLinkPad}`} onClick={onClose}>
+            {t('header.tracking')}
+          </Link>
+
+          <Link to="/contacts" className={`${s.navLink} ${s.navLinkPad}`} onClick={onClose}>
             {t('header.contacts')}
           </Link>
         </nav>
