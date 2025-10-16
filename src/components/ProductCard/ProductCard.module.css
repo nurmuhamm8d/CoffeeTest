@@ -6,6 +6,7 @@
   gap: 40px;
   padding: 24px;
   position: relative;
+  box-sizing: border-box;
 }
 
 .left {
@@ -30,11 +31,8 @@
   display: flex;
   align-items: center;
   justify-content: center;
-}
-
-.badgeText {
   color: #FFFFFF;
-  font-family: Montserrat;
+  font-family: Montserrat, sans-serif;
   font-weight: 500;
   font-size: 14px;
   line-height: 14px;
@@ -45,7 +43,6 @@
   width: 300px;
   height: 300px;
   position: relative;
-  overflow: visible;
 }
 
 .productImg {
@@ -73,7 +70,7 @@
 
 .sku {
   color: #523A29BF;
-  font-family: Montserrat;
+  font-family: Montserrat, sans-serif;
   font-weight: 400;
   font-size: 10px;
   line-height: 10px;
@@ -81,7 +78,7 @@
 
 .title {
   color: #523A29;
-  font-family: Montserrat;
+  font-family: Montserrat, sans-serif;
   font-weight: 400;
   font-size: 28px;
   line-height: 28px;
@@ -89,7 +86,7 @@
 
 .desc {
   color: #A6A19D;
-  font-family: Montserrat;
+  font-family: Montserrat, sans-serif;
   font-weight: 500;
   font-size: 16px;
   line-height: 16px;
@@ -109,7 +106,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  font-family: Montserrat;
+  font-family: Montserrat, sans-serif;
   font-weight: 500;
   font-size: 12px;
   line-height: 12px;
@@ -118,69 +115,20 @@
   border: 1px solid #C2C2C2;
 }
 
-.gram500 {
-  background: #523A29;
-  color: #FFFFFF;
-  width: 64px;
-  border: 1px solid #523A29;
-}
+.gram500 { background: #523A29; color: #FFFFFF; width: 64px; border: 1px solid #523A29; }
+.gram200 { width: 53px; opacity: 0; pointer-events: none; }
+.gram1000 { width: 64px; opacity: 0; pointer-events: none; }
 
-.gram200 {
-  width: 53px;
-  opacity: 0;
-  pointer-events: none;
-}
+.specBlock { height: 120px; display: flex; flex-direction: column; gap: 6px; }
 
-.gram1000 {
-  width: 64px;
-  opacity: 0;
-  pointer-events: none;
-}
+.specRow { display: flex; align-items: center; gap: 12px; }
 
-.specBlock {
-  height: 120px;
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-}
+.specLabel { min-width: 126px; color: #523A29BF; font-family: Montserrat, sans-serif; font-weight: 400; font-size: 10px; line-height: 10px; }
 
-.specRow {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-}
+.specValue { color: #523A29; font-family: Montserrat, sans-serif; font-weight: 400; font-size: 10px; line-height: 10px; }
 
-.specLabel {
-  min-width: 126px;
-  color: #523A29BF;
-  font-family: Montserrat;
-  font-weight: 400;
-  font-size: 10px;
-  line-height: 10px;
-}
-
-.specValue {
-  color: #523A29;
-  font-family: Montserrat;
-  font-weight: 400;
-  font-size: 10px;
-  line-height: 10px;
-}
-
-.roast {
-  width: 40px;
-  display: flex;
-  gap: 0;
-}
-
-.bean {
-  width: 8px;
-  height: 8px;
-}
-
-.beanDim {
-  opacity: 0.25;
-}
+.roast { width: 40px; display: flex; gap: 0; }
+.bean { width: 8px; height: 8px; }
 
 .priceRow {
   width: 551px;
@@ -190,11 +138,12 @@
   gap: 16px;
   margin-top: auto;
   justify-content: space-between;
+  position: relative;
 }
 
 .price {
   color: #523A29;
-  font-family: Montserrat;
+  font-family: Montserrat, sans-serif;
   font-weight: 500;
   font-size: 14px;
   line-height: 14px;
@@ -205,10 +154,7 @@
   transform: translateX(-50%);
 }
 
-.controls {
-  position: absolute;
-  right: 0;
-}
+.controls { position: absolute; right: 0; }
 
 .ctrlGroup {
   height: 40px;
@@ -230,22 +176,12 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 0 5.33px rgba(0, 0, 0, 0.10);
+  box-shadow: 0 0 5.33px rgba(0,0,0,0.10);
   color: #141617;
   cursor: pointer;
-  outline: none;
 }
 
-.trashBtn:focus,
-.plusBtn:focus {
-  outline: none;
-  box-shadow: 0 0 5.33px rgba(0, 0, 0, 0.10);
-}
-
-.trashIcon {
-  width: 16px;
-  height: 16px;
-}
+.trashIcon { width: 16px; height: 16px; }
 
 .qtyBox {
   width: 24px;
@@ -253,12 +189,141 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  border-left: 1px solid rgba(0, 0, 0, 0.10);
-  border-right: 1px solid rgba(0, 0, 0, 0.10);
+  border-left: 1px solid rgba(0,0,0,0.10);
+  border-right: 1px solid rgba(0,0,0,0.10);
   border-radius: 8px;
   font-weight: 400;
   font-size: 16px;
   line-height: 16px;
   color: #523A29;
   background: transparent;
+}
+
+@media (max-width: 440px) {
+  .card { display: none; }
+}
+
+
+.card-392 {
+  width: 392px;
+  background: #FFFFFF;
+  border-radius: 0;
+  padding: 16px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.left-392 {
+  width: 392px;
+  height: 300px;
+  background: #F5F1EF;
+  padding: 32px;
+  box-sizing: border-box;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.imgBox-392 { width: 300px; height: 300px; position: relative; }
+
+.img-392 {
+  position: absolute;
+  width: 219.84px;
+  height: 324.04px;
+  left: 40.38px;
+  top: -12.02px;
+  object-fit: contain;
+}
+
+.badge-8 {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: #D32E00;
+  color: #FFFFFF;
+  padding: 4px 12px;
+  border-radius: 0;
+  font-family: Montserrat, sans-serif;
+  font-weight: 500;
+  font-size: 8px;
+  line-height: 10px;
+  text-transform: uppercase;
+}
+
+.weightRow-392 { display: flex; gap: 8px; height: 23px; align-items: center; }
+.weightChip-m { display: inline-flex; padding: 4px 8px; height: 23px; background: #523A29; color: #FFFFFF; border-radius: 4px; font-family: Montserrat, sans-serif; font-weight: 500; font-size: 12px; line-height: 12px; }
+.weightChip-d { display: none; }
+
+.meta-392 { display: flex; flex-direction: column; gap: 16px; }
+
+.sku-392 { font-family: Montserrat, sans-serif; font-weight: 400; font-size: 10px; line-height: 12px; color: rgba(82,58,41,0.75); }
+
+.title-392 { margin: 0; font-family: Montserrat, sans-serif; font-weight: 400; font-size: 28px; line-height: 34px; color: #523A29; }
+
+.specWrap-392 { display: grid; grid-template-columns: 126px 1fr; column-gap: 56px; row-gap: 7px; }
+.specLeft-392 { display: grid; gap: 6px; }
+.specRight-392 { display: grid; gap: 7px; }
+.specLabel-392 { font-family: Montserrat, sans-serif; font-weight: 400; font-size: 10px; line-height: 12px; color: rgba(82,58,41,0.75); }
+.specVal-392 { font-family: Montserrat, sans-serif; font-weight: 400; font-size: 10px; line-height: 12px; color: #523A29; }
+.roastRow-392 { width: 40px; height: 8px; display: flex; gap: 0; align-items: center; }
+.beanIcon-392 { width: 8px; height: 8px; }
+
+.desc-392 { margin: 63px 0 0 0; font-family: Montserrat, sans-serif; font-weight: 500; font-size: 16px; line-height: 20px; color: #A6A19D; }
+
+.moreRow-392 {
+  margin-top: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  width: auto;
+}
+
+.moreText-392 { font-family: Montserrat, sans-serif; font-weight: 500; font-size: 16px; line-height: 20px; color: #A6A19D; }
+.moreIcon-392 { width: 16px; height: 16px; }
+
+.bottom-392 {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  column-gap: 16px;
+  width: 100%;
+}
+
+.price-392 { font-family: Montserrat, sans-serif; font-weight: 500; font-size: 20px; line-height: 24px; color: #523A29; }
+
+.controls-d { display: none; }
+
+.ctaAdd-m {
+  height: 56px;
+  border-radius: 16px;
+  background: #523A29;
+  color: #FDF9EF;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  border: 0;
+  width: 100%;
+}
+
+.ctaIcon-m { width: 28px; height: 28px; }
+.ctaText-m { font-family: Montserrat, sans-serif; font-weight: 500; font-size: 20px; line-height: 24px; }
+
+@media (min-width: 441px) {
+  .card-392 { display: none; }
+  .left-392 { display: none; }
+  .weightRow-392 { display: none; }
+  .meta-392 { display: none; }
+  .desc-392 { display: none; }
+  .moreRow-392 { display: none; }
+  .bottom-392 { display: none; }
+  .controls-d { display: none; }
+  .ctaAdd-m { display: none; }
+  .weightChip-d { display: none; }
 }

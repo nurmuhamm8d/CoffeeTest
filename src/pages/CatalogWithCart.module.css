@@ -18,3 +18,19 @@
 col {
   display: block;
 }
+
+.catalogCol {}
+.desktopCart {}
+
+@media (max-width: 440px) {
+  .wrap {
+    width: 440px;
+    margin: 0 auto;
+  }
+  .catalogCol {
+    padding: 110px 24px 24px;
+  }
+  .desktopCart {
+    display: none;
+  }
+}
